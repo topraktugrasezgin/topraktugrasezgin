@@ -1,16 +1,17 @@
-## Hi there 👋
+# 🧭 Toprak Tuğra Sezgin
 
-<!--
-**topraktugrasezgin06-wq/topraktugrasezgin06-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Harita · Konum · Mobil keşif**
 
-Here are some ideas to get you started:
+Flutter ile mobil uygulamalarda harita, konum ve keşif özellikleri üzerinde çalışıyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## BugünNereye’de üstlendiğim işler
+
+| Bölüm | Katkım |
+| --- | --- |
+| **Firar** | Yakındaki mekânları arama, kategoriye göre filtreleme, favoriler ve yol tarifi |
+| **Rotayı Devret** | Duraklara varışı konumla doğrulama ve rotaya yeni durak ekleme |
+| **Adımsayar** | Adım düelloları, ekip yarışları ve GPS’li koşu |
+
+**Tasarladığım oyun** · Kim Bu Katil?
+
+[BugünNereye tanıtım sayfası](https://bugunnereye.meccode.com)
