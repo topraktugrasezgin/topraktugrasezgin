@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E86A17&center=true&vCenter=true&width=850&lines=Bilgisayar+Programc%C4%B1l%C4%B1%C4%9F%C4%B1+%C3%96%C4%9Frencisi;Web+Tasar%C4%B1m%C4%B1+%26+Frontend+Geli%C5%9Ftirme;HTML+%2F+CSS+%2F+JavaScript;Flutter+%26+Dart+ile+Mobil+Geli%C5%9Ftirme;Python+%26+C%23+Programlama;Proje+Y%C3%B6netimi+%26+Ekip+Koordinasyonu" alt="Animasyonlu tanıtım"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E86A17&center=true&vCenter=true&width=850&lines=Bilgisayar+Programc%C4%B1l%C4%B1%C4%9F%C4%B1+%C3%96%C4%9Frencisi;Web+Tasar%C4%B1m%C4%B1+%26+Frontend+Geli%C5%9Ftirme;HTML+%2F+CSS+%2F+JavaScript;Flutter+%26+Dart+ile+Mobil+Geli%C5%9Ftirme;Python+%26+C%23+Programlama" alt="Animasyonlu tanıtım"/>
 
 <br/><br/>
 
