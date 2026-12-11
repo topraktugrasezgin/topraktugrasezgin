@@ -128,33 +128,11 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 
 </div>
 
-### Projedeki rolüm ve sorumluluklarım
+### Projedeki görevlerim ve teknik sorumluluklarım
 
-<div align="center">
+BugünNereye projesinde **Firar, Rota ve Hareket** alanlarının geliştirme süreçlerinde görev alıyorum.
 
-<img src="https://img.shields.io/badge/TEAM%20ROLE-DEPUTY%20TEAM%20LEAD-9E1B1E?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MOBILE-FEATURE%20DEVELOPMENT-E86A17?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BACKEND-API%20INTEGRATION-7A1215?style=for-the-badge"/>
-
-</div>
-
-BugünNereye projesinde **Ekip Lideri Yardımcısı** olarak görev alıyorum. Ekip koordinasyonu, görev takibi ve geliştirme süreçlerinin düzenli ilerlemesine katkı sağlıyorum.
-
-Bunun yanında projenin **Firar, Rota ve Hareket** alanlarının teknik geliştirme çalışmalarında sorumluluk alıyorum.
-
-#### Ekip koordinasyonu
-
-- Ekip liderinin bulunmadığı durumlarda ekip koordinasyonunu üstlenme
-- Ekip içi iletişim ve görev takibine destek olma
-- Geliştirme süreçlerinin planlı ilerlemesine katkı sağlama
-- Ekip çalışmalarının takibini ve koordinasyonunu yürütme
-
-#### Teknik görev alanlarım
-
-**1. Harita, Mekân Arama ve Keşif**
+#### 1. Harita, Mekân Arama ve Keşif
 
 - Harita ve mekân arama ekranları
 - Kategori bazlı mekân keşfi
@@ -162,7 +140,7 @@ Bunun yanında projenin **Firar, Rota ve Hareket** alanlarının teknik gelişti
 - Konum ve koordinat bilgilerinin kullanılması
 - Yakındaki mekânların sorgulanması
 
-**2. Rota ve Rotayı Devret**
+#### 2. Rota ve Rotayı Devret
 
 - Yakın rotaların alınması
 - Rotayı devralma işlemleri
@@ -171,7 +149,7 @@ Bunun yanında projenin **Firar, Rota ve Hareket** alanlarının teknik gelişti
 - Rota tamamlama süreçleri
 - Durak ve varış koşullarının takibi
 
-**3. Yakınlık ve Hareket**
+#### 3. Yakınlık ve Hareket
 
 - Adım ve hareket özellikleri
 - Keşif servisleriyle bağlantılar
