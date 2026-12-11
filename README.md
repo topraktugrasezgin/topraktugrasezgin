@@ -1,17 +1,17 @@
 
-<!-- ===================================================== -->
-<!-- TOP PROFILE BANNER                                    -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- PROFİL KAPAĞI -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:121316,35:1E2025,65:7A1215,100:9E1B1E&text=TOPRAK%20TUĞRA%20SEZGİN&fontSize=42&fontColor=E2E0DC&fontAlignY=38&animation=twinkling&desc=DEVELOPER%20%7C%20DEPUTY%20TEAM%20LEAD&descAlignY=58&descSize=15&descColor=F4A236" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:121316,35:1E2025,65:7A1215,100:9E1B1E&text=TOPRAK%20TUĞRA%20SEZGİN&fontSize=42&fontColor=E2E0DC&fontAlignY=38&animation=twinkling&desc=YAZILIM%20GELİŞTİRİCİ%20%7C%20EKİP%20YÖNETİMİ&descAlignY=58&descSize=15&descColor=F4A236" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E86A17&center=true&vCenter=true&width=700&lines=Computer+Programming+Student;Flutter+%26+Mobile+Application+Development;Backend+Integration+%7C+Go+%7C+PostgreSQL;Building+Real+World+Projects;Learning%2C+Developing%2C+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E86A17&center=true&vCenter=true&width=700&lines=Bilgisayar+Programcılığı+Öğrencisi;Flutter+%26+Mobil+Uygulama+Geliştirme;Go+%26+PostgreSQL+ile+Backend;Gerçek+Projeler+Üzerinde+Çalışıyorum;Öğreniyorum%2C+Geliştiriyorum%2C+Üretiyorum." />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=9E1B1E&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFİL+GÖRÜNTÜLENME&color=9E1B1E&style=for-the-badge" />
 
 <br/><br/>
 
@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/GitHub-121316?style=for-the-badge&logo=github&logoColor=E2E0DC"/>
 </a>
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/Portfolio-9E1B1E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portföy-9E1B1E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://github.com/YOUR_USERNAME">
 <img src="https://img.shields.io/badge/BugünNereye-E86A17?style=for-the-badge&logo=googlemaps&logoColor=white"/>
@@ -29,108 +29,106 @@
 
 ---
 
-<!-- ===================================================== -->
-<!-- ABOUT ME                                              -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- HAKKIMDA -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-9E1B1E?style=flat-square"/> About Me
+## <img src="https://img.shields.io/badge/01-HAKKIMDA-9E1B1E?style=flat-square"/> Hakkımda
 
 ```yaml
-name: Toprak Tuğra Sezgin
-role: Computer Programming Student
-position: Deputy Team Lead
-focus:
-  - Mobile Application Development
-  - Flutter & Dart
-  - Backend Integration
-  - Location-Based Applications
-  - Database Systems
-currently_working_on: BugünNereye
+ad: Toprak Tuğra Sezgin
+alan: Bilgisayar Programcılığı
+pozisyon: Ekip Lideri Yardımcısı
+odak_alanlarım:
+  - Mobil Uygulama Geliştirme
+  - Flutter ve Dart
+  - Backend Entegrasyonu
+  - Konum Tabanlı Uygulamalar
+  - Veritabanı Sistemleri
+üzerinde_çalıştığım_proje: BugünNereye
 ```
 
-I am a Computer Programming student interested in mobile application development, software architecture and real-world software projects.
+Bilgisayar Programcılığı öğrencisiyim. Mobil uygulama geliştirme, yazılım mimarisi ve gerçek projeler üzerinde çalışarak kendimi geliştirmeye odaklanıyorum.
 
-I actively contribute to **BugünNereye**, a location-based discovery and social exploration application.
+**BugünNereye** adlı konum tabanlı keşif ve sosyal deneyim uygulamasında aktif olarak görev alıyorum.
 
-As Deputy Team Lead, I support team coordination and development processes when the team leader is unavailable.
+Ekip Lideri Yardımcısı olarak, ekip liderinin bulunmadığı durumlarda ekip koordinasyonuna ve geliştirme süreçlerinin takibine destek oluyorum.
 
-My main responsibilities include map-based discovery, location services, route systems, activity tracking and mobile application features.
-
-<br/>
+Başlıca çalışma alanlarım harita ve konum özellikleri, mekân keşfi, rota sistemleri, hareket takibi ve mobil uygulama geliştirmedir.
 
 ---
 
-<!-- ===================================================== -->
-<!-- FEATURED PROJECT                                      -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- ÖNE ÇIKAN PROJE -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/02-FEATURED%20PROJECT-9E1B1E?style=flat-square"/> Featured Project
+## <img src="https://img.shields.io/badge/02-ÖNE%20ÇIKAN%20PROJE-9E1B1E?style=flat-square"/> Öne Çıkan Proje
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1E2025,100:7A1215&text=BUGÜNNEREYE&fontSize=34&fontColor=E2E0DC&animation=fadeIn"/>
 
-### Discover. Explore. Experience.
+### Keşfet. Gez. Deneyimle.
 
-**BugünNereye** is a location-based mobile application designed to help people discover places, explore their surroundings and create shared experiences.
+**BugünNereye**, kullanıcıların çevrelerindeki mekânları keşfetmelerini, yeni rotalar oluşturmalarını ve arkadaşlarıyla ortak deneyimler yaşamalarını sağlayan konum tabanlı bir mobil uygulamadır.
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/PROJECT%20REPOSITORY-9E1B1E?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="BUGUNNEREYE_REPO_URL">
+<img src="https://img.shields.io/badge/PROJE%20DEPOSU-9E1B1E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
-### My Contribution Areas
+### Projedeki Görev Alanlarım
 
-| Module | Description |
+| Modül | Açıklama |
 |:---|:---|
-| 🗺️ **Firar** | Map interface, nearby places, location and category search |
-| 📍 **Rotayı Devret** | Route handover, arrival verification and new stop flow |
-| 🧭 **Discovery** | Personalized discovery, places and events |
-| 🏃 **Activity Tracking** | Step counter, GPS-based movement and team activities |
-| 🎮 **Kim Bu Katil?** | Game concept and game screen development |
+| 🗺️ **Firar** | Harita arayüzü, yakındaki mekânlar, konum ve kategori araması |
+| 📍 **Rotayı Devret** | Rota devralma, varış doğrulama ve yeni durak ekleme akışı |
+| 🧭 **Keşif** | Kişiselleştirilmiş keşif önerileri, mekânlar ve etkinlikler |
+| 🏃 **Hareket Takibi** | Adımsayar, GPS tabanlı hareket ve ekip etkinlikleri |
+| 🎮 **Kim Bu Katil?** | Oyun fikri ve oyun ekranı geliştirme |
 
-### Responsibilities
+### Sorumluluklarım
 
-- Mobile map and location-based features
-- Place discovery and search integration
-- Route and arrival workflows
-- Activity and step-tracking features
-- Team coordination support
+- Mobil harita ve konum tabanlı özellikler
+- Mekân keşfi ve arama entegrasyonu
+- Rota ve varış süreçleri
+- Aktivite ve adım takibi özellikleri
+- Ekip koordinasyonuna destek
 
 ---
 
-<!-- ===================================================== -->
-<!-- TECH STACK                                            -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- TEKNOLOJİLER -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/03-TECH%20STACK-9E1B1E?style=flat-square"/> Technologies & Tools
+## <img src="https://img.shields.io/badge/03-TEKNOLOJİLER-9E1B1E?style=flat-square"/> Kullandığım Teknolojiler
 
-### Mobile Development
+### Mobil Uygulama Geliştirme
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark"/>
 </p>
 
-### Backend & Database
+### Backend ve Veritabanı
 
 <p>
 <img src="https://skillicons.dev/icons?i=go,postgres,mysql,sqlite&theme=dark"/>
 </p>
 
-### Web Development
+### Web Geliştirme
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark"/>
 </p>
 
-### Development Tools
+### Geliştirme Araçları
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker&theme=dark"/>
 </p>
 
-### Location Technologies
+### Harita ve Konum Teknolojileri
 
 <p>
 <img src="https://img.shields.io/badge/OpenStreetMap-7D848D?style=for-the-badge&logo=openstreetmap&logoColor=white"/>
@@ -140,29 +138,29 @@ My main responsibilities include map-based discovery, location services, route s
 
 ---
 
-<!-- ===================================================== -->
-<!-- CERTIFICATIONS                                        -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- SERTİFİKALAR -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/04-CERTIFICATIONS-B89352?style=flat-square"/> Certifications & Learning
+## <img src="https://img.shields.io/badge/04-SERTİFİKALAR-B89352?style=flat-square"/> Sertifikalar ve Eğitimler
 
-I continuously improve my technical knowledge through online training, practical exercises and software development projects.
+Teknik bilgi ve becerilerimi çevrim içi eğitimler, uygulamalı çalışmalar ve yazılım projeleriyle geliştirmeye devam ediyorum.
 
-| Certificate | Institution |
+| Eğitim / Sertifika | Kurum |
 |:---|:---|
-| Certificate Name 1 | BTK Akademi |
-| Certificate Name 2 | BTK Akademi |
-| Certificate Name 3 | Institution Name |
+| Sertifika Adı 1 | BTK Akademi |
+| Sertifika Adı 2 | BTK Akademi |
+| Sertifika Adı 3 | Kurum Adı |
 
-> Replace these example entries with your actual certificates. Add certificate verification links where available.
+> Bu alan gerçek sertifika adları ve doğrulama bağlantılarıyla güncellenecektir.
 
 ---
 
-<!-- ===================================================== -->
-<!-- GITHUB STATISTICS                                     -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- GITHUB İSTATİSTİKLERİ -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/05-GITHUB%20STATISTICS-9E1B1E?style=flat-square"/> GitHub Overview
+## <img src="https://img.shields.io/badge/05-GITHUB%20İSTATİSTİKLERİ-9E1B1E?style=flat-square"/> GitHub İstatistiklerim
 
 <div align="center">
 
@@ -178,25 +176,25 @@ I continuously improve my technical knowledge through online training, practical
 
 ---
 
-<!-- ===================================================== -->
-<!-- CONTRIBUTION SNAKE                                    -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- KATKI GRAFİĞİ -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/06-CONTRIBUTION%20ACTIVITY-9E1B1E?style=flat-square"/> Contribution Graph
+## <img src="https://img.shields.io/badge/06-KATKI%20GRAFİĞİ-9E1B1E?style=flat-square"/> Geliştirme Geçmişim
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub katkı animasyonu"/>
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!-- CONTACT                                               -->
-<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- İLETİŞİM -->
+<!-- ================================================= -->
 
-## <img src="https://img.shields.io/badge/07-CONNECT-9E1B1E?style=flat-square"/> Let's Connect
+## <img src="https://img.shields.io/badge/07-İLETİŞİM-9E1B1E?style=flat-square"/> Benimle İletişime Geçin
 
 <div align="center">
 
@@ -212,6 +210,6 @@ I continuously improve my technical knowledge through online training, practical
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:9E1B1E,50:7A1215,100:121316"/>
 
-<sub>Designed with purpose. Built with curiosity. Developed with passion.</sub>
+<sub>Üretmeye, öğrenmeye ve geliştirmeye devam ediyorum.</sub>
 
 </div>
