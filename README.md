@@ -93,6 +93,25 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 
 <div align="center">
 
+### 📱 Uygulama Ekranları
+
+<p align="center">
+  <img src="./bugunnereye-banner.webp" width="100%" alt="BugünNereye uygulama bannerı"/>
+</p>
+
+<p align="center">
+  <img src="./bugunnereye-home.webp" width="32%" alt="Ana sayfa"/>
+  <img src="./bugunnereye-world.webp" width="32%" alt="Keşfet ekranı"/>
+  <img src="./bugunnereye-map.webp" width="32%" alt="Harita ekranı"/>
+</p>
+
+<p align="center">
+  <img src="./bugunnereye-game.webp" width="32%" alt="Oyun ekranı"/>
+  <img src="./bugunnereye-herox.webp" width="32%" alt="HeroX ekranı"/>
+</p>
+
+<br/>
+
 <a href="https://bugunnereye.meccode.com">
 <img src="https://img.shields.io/badge/PROJE%20WEB%20SİTESİ-E86A17?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
