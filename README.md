@@ -70,12 +70,19 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 - Mağaza işleyişine ve kullanılan sistemlere uyum sağlama
 - Yoğun çalışma temposunda ekip çalışmasına katkı
 
-**Sosyal Güvenlik Kurumu (SGK) | Stajyer**
+**Sosyal Güvenlik Kurumu (SGK) | İdari İşler Stajyeri**
 
 - Evrak düzenleme ve dosyalama işlemleri
 - Belge takibi ve ofis destek çalışmaları
 - Vatandaşlarla iletişim süreçlerine destek
 - Kurum içi iş akışlarını ve ofis süreçlerini öğrenme
+
+**JR Sürmeli | Komi**
+
+- Salon ve masa hazırlıklarının yapılması
+- Servis ekibine operasyonel destek sağlama
+- Servis ekipmanlarının hazırlanması
+- Ekip çalışması ve misafir memnuniyetine katkı
 
 ---
 
@@ -121,20 +128,85 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 
 </div>
 
-### Projedeki rolüm
+### Projedeki rolüm ve sorumluluklarım
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/TEAM%20ROLE-DEPUTY%20TEAM%20LEAD-9E1B1E?style=for-the-badge"/>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MOBILE-FEATURE%20DEVELOPMENT-E86A17?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BACKEND-API%20INTEGRATION-7A1215?style=for-the-badge"/>
+
 </div>
 
-BugünNereye projesinde **Ekip Lideri Yardımcısı** olarak görev alıyorum. Ekip liderinin bulunmadığı durumlarda ekip koordinasyonunu ve süreç takibini üstleniyorum.
+BugünNereye projesinde **Ekip Lideri Yardımcısı** olarak görev alıyorum. Ekip koordinasyonu, görev takibi ve geliştirme süreçlerinin düzenli ilerlemesine katkı sağlıyorum.
 
-- Ekip içi iletişime destek olma
-- Görev ve geliştirme süreçlerinin takibi
-- Ekip çalışmalarının düzenli ilerlemesine katkı
-- Planlama ve koordinasyon süreçlerinde sorumluluk alma
+Bunun yanında projenin **Firar, Rota ve Hareket** alanlarının teknik geliştirme çalışmalarında sorumluluk alıyorum.
+
+#### Ekip koordinasyonu
+
+- Ekip liderinin bulunmadığı durumlarda ekip koordinasyonunu üstlenme
+- Ekip içi iletişim ve görev takibine destek olma
+- Geliştirme süreçlerinin planlı ilerlemesine katkı sağlama
+- Ekip çalışmalarının takibini ve koordinasyonunu yürütme
+
+#### Teknik görev alanlarım
+
+**1. Harita, Mekân Arama ve Keşif**
+
+- Harita ve mekân arama ekranları
+- Kategori bazlı mekân keşfi
+- Etkinlik ve yakın çevre özellikleri
+- Konum ve koordinat bilgilerinin kullanılması
+- Yakındaki mekânların sorgulanması
+
+**2. Rota ve Rotayı Devret**
+
+- Yakın rotaların alınması
+- Rotayı devralma işlemleri
+- Varış bildirimi
+- Sonraki durağa geçiş
+- Rota tamamlama süreçleri
+- Durak ve varış koşullarının takibi
+
+**3. Yakınlık ve Hareket**
+
+- Adım ve hareket özellikleri
+- Keşif servisleriyle bağlantılar
+- Cüzdan, bildirim ve mesajlaşma servisleriyle entegrasyon akışı
+- Canlı olay bağlantıları
+
+#### Teknik dosya ve servisler
+
+| Alan | Dosya / Servis |
+|:---|:---|
+| Mobil harita ve keşif | `escape_screen.dart` |
+| Mobil keşif veri katmanı | `escape_data.dart` |
+| Rota ekranı | `relay_panel.dart` |
+| Rota veri katmanı | `relay_data.dart` |
+| Places API | `places/handler.go` |
+| Places servisleri | `places/service.go` |
+| Coğrafi veri erişimi | `places.sql.go` |
+| Rota API | `relay/handler.go` |
+| Rota servisleri | `relay/service.go` |
+| Keşif servisi | `discovery/service.go` |
+| Adım servisi | `steps/service.go` |
+
+#### Teknik çalışma akışı
+
+**Mobil uygulama ve harita:**
+
+`escape_screen.dart` → `escape_data.dart` → `GET /v1/places/nearby` → `places/service.go` → PostGIS
+
+**Rota işlemleri:**
+
+`relay_panel.dart` → `relay_data.dart` → `relay/service.go`
+
+Rota işlemlerinde `claim`, `arrive`, `answer`, `next` ve `complete` uçları kullanılır. Varış ve durak koşulları backend servis katmanında uygulanır.
+
+Coğrafi sorgularda `ST_DWithin` yarıçap filtresi, `ST_Distance` ise mesafe hesabı için kullanılır.
 
 ---
 
