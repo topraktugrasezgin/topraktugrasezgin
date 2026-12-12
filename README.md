@@ -16,12 +16,11 @@
 <a href="https://topraktugrasezgin.github.io/toprak-tugra-portfolio/index.html">
 <img src="https://img.shields.io/badge/PORTFÖYÜM-9E1B1E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-<a href="https://topraktugrasezgin.github.io/toprak-tugra-portfolio/Toprak_Tugra_Sezgin_CV_Arial.pdf">
-<img src="https://img.shields.io/badge/CV'Mİ%20GÖRÜNTÜLE-7A1215?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
+
 <a href="https://bugunnereye.meccode.com">
 <img src="https://img.shields.io/badge/BUGÜNNEREYE-3A2E28?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/topraktugrasezgin/">
 <img src="https://img.shields.io/badge/LINKEDIN-1E2025?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -44,7 +43,7 @@
 
 Yazılım geliştirme eğitimime Nezihe Soydan Mesleki ve Teknik Anadolu Lisesi Yazılım Geliştirme bölümünde başladım. Eğitimime **Yozgat Bozok Üniversitesi Bilgisayar Programcılığı** programında devam ediyorum.
 
-HTML, CSS ve JavaScript kullanarak web arayüzleri geliştiriyorum. Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi ilerletiyorum. Python ve C# programlama, görsel tasarım ve proje yönetimi konularında da çalışmalar yapıyorum.
+HTML, CSS ve JavaScript kullanarak web arayüzleri geliştiriyorum. Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi ilerletiyorum. Python ve C# programlama ile görsel tasarım konularında da çalışmalar yapıyorum.
 
 Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendiklerimi projelere dönüştürmeye önem veriyorum.
 
@@ -122,15 +121,16 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 <a href="https://bugunnereye.meccode.com">
 <img src="https://img.shields.io/badge/PROJE%20WEB%20SİTESİ-E86A17?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
+
 <a href="https://github.com/duyguozkan/bugunnereye-tanitim">
 <img src="https://img.shields.io/badge/PROJE%20TANITIMI-9E1B1E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
-### Projedeki görevlerim ve teknik sorumluluklarım
+### Projedeki teknik katkılarım
 
-BugünNereye projesinde **Firar, Rota ve Hareket** alanlarının geliştirme süreçlerinde görev alıyorum.
+BugünNereye projesinde **Firar, Rota ve Hareket** alanlarının yazılım geliştirme çalışmalarına katkı sağlıyorum.
 
 #### 1. Harita, Mekân Arama ve Keşif
 
@@ -261,7 +261,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 | Microsoft Excel | Orta |
 | Microsoft PowerPoint | Kullanım deneyimi |
 
-### Geliştirme Araçları ve Proje Yönetimi
+### Geliştirme Araçları
 
 <div align="center">
 
@@ -274,7 +274,6 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 
 <img src="https://img.shields.io/badge/AGILE-9E1B1E?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SCRUM-7A1215?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PROJECT%20MANAGEMENT-3A2E28?style=for-the-badge"/>
 
 </div>
 
@@ -299,6 +298,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 <br/>
 <sub>08.05.2026</sub>
 </td>
+
 <td align="center" width="33%">
 <a href="Sistem_Muhendisligi.png">
 <img src="Sistem_Muhendisligi.png" width="145" alt="Sistem Mühendisliği sertifikası"/>
@@ -308,6 +308,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 <br/>
 <sub>29.11.2026</sub>
 </td>
+
 <td align="center" width="33%">
 <a href="Proje_Yonetimi.png">
 <img src="Proje_Yonetimi.png" width="145" alt="Proje Yönetimi sertifikası"/>
@@ -318,6 +319,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 <sub>29.09.2025</sub>
 </td>
 </tr>
+
 <tr>
 <td align="center" width="33%">
 <a href="Cevik_Proje_Yonetimi.png">
@@ -328,6 +330,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 <br/>
 <sub>28.09.2025</sub>
 </td>
+
 <td align="center" width="33%">
 <a href="Bilgi_Teknolojilerine_Giris.png">
 <img src="Bilgi_Teknolojilerine_Giris.png" width="145" alt="Bilgi Teknolojilerine Giriş sertifikası"/>
@@ -337,6 +340,7 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 <br/>
 <sub>28.09.2025</sub>
 </td>
+
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/BTK%20AKADEMİ-ÖĞRENMEYE%20DEVAM-7A1215?style=for-the-badge"/>
 <br/><br/>
@@ -375,10 +379,6 @@ Flutter ve Dart ile mobil uygulama geliştirme alanında kendimi geliştiriyorum
 
 <a href="https://topraktugrasezgin.github.io/toprak-tugra-portfolio/index.html">
 <img src="https://img.shields.io/badge/KİŞİSEL%20PORTFÖYÜM-9E1B1E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://topraktugrasezgin.github.io/toprak-tugra-portfolio/Toprak_Tugra_Sezgin_CV_Arial.pdf">
-<img src="https://img.shields.io/badge/CV'Mİ%20GÖRÜNTÜLE-7A1215?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 
 <a href="https://github.com/topraktugrasezgin">
