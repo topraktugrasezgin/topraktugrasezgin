@@ -128,33 +128,37 @@ Yeni sistemleri öğrenmeye, farklı alanlarda deneyim kazanmaya ve öğrendikle
 
 </div>
 
-### Projedeki teknik katkılarım
+### BugünNereye’deki katkılarım
 
-BugünNereye projesinde **Firar, Rota ve Hareket** alanlarının yazılım geliştirme çalışmalarına katkı sağlıyorum.
+Flutter ve Dart ile harita ve keşif ekranları üzerinde çalışıyorum. Yakındaki mekânları bulmak için Go servisleri ve PostGIS ile konum sorguları yapıyorum.
 
-#### 1. Harita, Mekân Arama ve Keşif
+#### 1. Firar ve mekân arama
 
-- Harita ve mekân arama ekranları
-- Kategori bazlı mekân keşfi
-- Etkinlik ve yakın çevre özellikleri
-- Konum ve koordinat bilgilerinin kullanılması
-- Yakındaki mekânların sorgulanması
+- Yakındaki mekânları haritada gösterme, isme veya kategoriye göre arama
+- Seçilen mekâna olan mesafeyi ve tahmini varış süresini gösterme
+- Mekân ayrıntıları, favoriler ve keşif geçmişi
 
-#### 2. Rota ve Rotayı Devret
+#### 2. Keşfet ve etkinlikler
 
-- Yakın rotaların alınması
-- Rotayı devralma işlemleri
-- Varış bildirimi
-- Sonraki durağa geçiş
-- Rota tamamlama süreçleri
-- Durak ve varış koşullarının takibi
+- Keşif tercihleri ve Günün Keşfi için içerik seçimi
+- Kategori, imkân, ortalama bütçe, mesafe ve şehir filtreleriyle kişiye göre mekân listeleme
+- Etkinlik oluşturma ve etkinliklere katılma
 
-#### 3. Yakınlık ve Hareket
+#### 3. Rotayı Devret
 
-- Adım ve hareket özellikleri
-- Keşif servisleriyle bağlantılar
-- Cüzdan, bildirim ve mesajlaşma servisleriyle entegrasyon akışı
-- Canlı olay bağlantıları
+- Yakındaki rotaları listeleme, rotayı devralma ve durağa varışı konumla doğrulama
+- Durak sorularını yanıtlama, gözlemleri kaydetme ve yeni durak ekleme
+- Sonraki durağa geçiş ve tamamlanan rotayı paylaşma
+
+#### 4. Konum ve hareket
+
+- Dünyaya Açıl’ın konum ve harita özellikleri, SİNYAL için yakınlık hesabı
+- Adımsayar, adım düelloları, ekip yarışları, yürüyüş ve GPS’li koşu
+- Hareket ve keşif servislerinin cüzdan, bildirim, mesajlaşma ve canlı olay servisleriyle bağlantıları
+
+#### 5. Oyun tasarımı
+
+BugünNereye için **Kim Bu Katil?** oyununu tasarladım.
 
 #### Teknik dosya ve servisler
 
